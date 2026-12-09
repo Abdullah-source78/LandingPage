@@ -3,192 +3,234 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#070c15">
+  <meta name="theme-color" content="#0b1016">
   <meta name="description" content="Pixolab Solutions designs, builds and runs mobile apps, web platforms and AI products. Tell us what you're building.">
-  <meta property="og:title" content="Pixolab Solutions — From idea to running product">
+  <meta property="og:title" content="Pixolab Solutions — From idea to launch">
   <meta property="og:description" content="Mobile apps, web platforms and AI products, designed, built and kept running by one studio.">
   <meta property="og:type" content="website">
-  <title>Pixolab Solutions — Build your next product</title>
+  <title>Pixolab Solutions — From idea to launch</title>
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
-  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9.5L5 20v-3.5H4z"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 34 34"><rect width="34" height="34" rx="11" fill="currentColor"/><path d="M11.5 12v10M17 8v18M22.5 11v12" stroke="#0b1016" stroke-width="3" stroke-linecap="round"/></symbol>
+  </defs></svg>
+
+  <div class="pre" aria-hidden="true"><svg class="pre-logo"><use href="#i-mark"/></svg><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></div>
 
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Pixolab Solutions home">
-        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M16 12 8 20l8 8M24 12l8 8-8 8"/></svg></span>
-        <span>PIXOLAB <b>SOLUTIONS</b></span>
-      </a>
+    <nav class="navbar" aria-label="Main">
+      <a class="mark" href="#top" aria-label="Pixolab Solutions home"><svg><use href="#i-mark"/></svg></a>
+      <div class="links" id="nav">
+        <a class="on" href="#top">Home</a><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a>
+      </div>
+      <a class="btn btn-small" href="#start"><span>Start a project</span><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
-      <nav class="nav" id="nav">
-        <a href="#what">What we build</a><a href="#process">How it works</a><a href="#work">Selected work</a><a href="#faq">Questions</a>
-        <a class="nav-cta" href="#contact">Discuss your project <span>↗</span></a>
-      </nav>
-    </div>
-    <div class="scroll-progress" aria-hidden="true"></div>
+    </nav>
   </header>
 
   <main id="top">
-    <section class="hero" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR PRODUCT, BUILT TO RUN</div>
-          <h1>Have an idea?<br><span>We turn it into</span><br><em>a real product.</em></h1>
-          <p class="hero-sub">Mobile apps, web platforms and AI products — designed, built and kept running by one software studio.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact"><b>Plan your project</b><span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="button button-ghost" href="#what"><b>See what we build</b><span class="arrow" aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-proof"><span class="proof-icon">✳</span><span>One team from first scope to ongoing support.</span></div>
+    <!-- Hero -->
+    <section class="hero">
+      <h1 aria-label="From idea to launch."><span class="line"><span style="--d:1.35s">From Idea</span></span><span class="line"><span style="--d:1.47s">to <b class="typed" data-typed="Launch.|App.|Platform.|AI product.">Launch.</b></span></span></h1>
+
+      <div class="strip load" style="--d:1.65s" aria-hidden="true">
+        <div class="strip-track">
+          <div class="shot" style="--bg:linear-gradient(160deg,#0b1016,#14324a)"><small>Learn / Connect</small><strong>Learning<br>without limits.</strong><span class="bars"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="shot phone" style="--bg:linear-gradient(160deg,#5ce1ff,#0f86c9)"><small>Student app</small><strong>Hi there.</strong><span class="rows"><i></i><i></i><i></i></span></div>
+          <div class="shot" style="--bg:linear-gradient(160deg,#eef3f6,#cfdde6);--fg:#0b1016"><small>Campaigns</small><strong>Every call,<br>tracked.</strong><span class="bars"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="shot phone" style="--bg:linear-gradient(160deg,#122a3d,#06406b)"><small>Support chat</small><strong>How can<br>we help?</strong><span class="rows"><i></i><i></i><i></i></span></div>
+          <div class="shot" style="--bg:linear-gradient(160deg,#0f86c9,#063a5e)"><small>AI studio</small><strong>Video in.<br>Visuals out.</strong><span class="bars"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="shot phone" style="--bg:linear-gradient(160deg,#f4f7f9,#bfe9fb);--fg:#0b1016"><small>Planner</small><strong>Today</strong><span class="rows"><i></i><i></i><i></i></span></div>
+          <div class="shot" style="--bg:linear-gradient(160deg,#0b1016,#243240)"><small>Insights</small><strong>See the<br>bigger picture.</strong><span class="bars"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="shot phone" style="--bg:linear-gradient(160deg,#3dbdea,#0b5c8f)"><small>Speaking practice</small><strong>Say it<br>out loud.</strong><span class="rows"><i></i><i></i><i></i></span></div>
         </div>
+      </div>
 
-        <div class="scene" id="scene" aria-label="Three-dimensional illustration of a connected digital product">
-          <div class="scene-fit">
-            <div class="stage" id="stage">
-              <div class="scene-grid"></div>
-              <div class="slab slab-3"></div>
-              <div class="slab slab-2"></div>
-              <div class="slab slab-1"></div>
-
-              <div class="orb-core">
-                <div class="orb-inner"><span class="visual-kicker">PIXOLAB / DIGITAL STUDIO</span><strong>Ideas,<br>made real.</strong><small>DESIGN · DEVELOPMENT · GROWTH</small></div>
-              </div>
-
-              <div class="float-card card-dashboard">
-                <div class="card-top"><span class="tiny-dots">•••</span><span class="live"><i></i> LIVE</span></div>
-                <div class="dash-title">Product overview</div>
-                <div class="dash-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="dash-foot"><span>System status</span><b>Operational</b></div>
-              </div>
-
-              <div class="float-card card-mobile">
-                <div class="phone-speaker"></div><div class="phone-logo">PX</div>
-                <div class="phone-line long"></div><div class="phone-line"></div>
-                <div class="phone-tile-row"><i></i><i></i><i></i></div>
-                <div class="phone-action"></div>
-              </div>
-
-              <div class="float-tag tag-ai"><span>✦</span> AI integrated</div>
-              <div class="float-tag tag-cloud"><span>⌁</span> Built to scale</div>
-
-              <div class="cube-pos cube-a"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-              <div class="cube-pos cube-b"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-            </div>
-          </div>
-          <div class="scene-caption">IDEA <b>→</b> DESIGN <b>→</b> PRODUCT</div>
-        </div>
+      <p class="hero-lead load" style="--d:1.8s">We design and build mobile apps, web platforms and AI products — and keep them running after launch. One studio, from first idea to ongoing support.</p>
+      <div class="hero-actions load" style="--d:1.92s">
+        <a class="btn" href="#start"><span>Start a project</span><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+        <a class="text-link" href="#work">View our work <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
-    <section class="trust-strip">
-      <div class="container trust-inner"><span>ONE STUDIO</span><i></i><span>END-TO-END BUILD</span><i></i><span>ONGOING SUPPORT</span></div>
-    </section>
-
-    <section class="section what-section" id="what">
-      <div class="container">
-        <div class="section-heading">
-          <div><div class="eyebrow">WHAT YOU CAN BUILD</div><h2>Everything your product<br><span>needs to work.</span></h2></div>
-          <p>From the interface people use to the systems behind it, we bring the moving parts together. Pick one to start your enquiry.</p>
-        </div>
-        <div class="service-grid">
-          <a class="service-card tilt" href="#contact" data-type="Mobile application"><div class="service-icon" aria-hidden="true">▣</div><h3>Mobile applications</h3><p>Android and iOS experiences, from product design through release.</p><span class="card-go">Start with this <i>↗</i></span></a>
-          <a class="service-card tilt" href="#contact" data-type="Web platform / portal"><div class="service-icon" aria-hidden="true">⌘</div><h3>Web platforms</h3><p>Customer-facing products, dashboards and staff portals.</p><span class="card-go">Start with this <i>↗</i></span></a>
-          <a class="service-card tilt" href="#contact" data-type="AI product"><div class="service-icon" aria-hidden="true">⌁</div><h3>AI products</h3><p>Useful AI features and complete AI-powered applications.</p><span class="card-go">Start with this <i>↗</i></span></a>
-          <a class="service-card tilt" href="#contact" data-type="Cloud &amp; hosting"><div class="service-icon" aria-hidden="true">☁</div><h3>Cloud &amp; infrastructure</h3><p>Servers, databases, hosting and monitoring to keep products running.</p><span class="card-go">Start with this <i>↗</i></span></a>
-          <a class="service-card tilt" href="#contact" data-type="Desktop or data tool"><div class="service-icon" aria-hidden="true">▤</div><h3>Desktop &amp; data tools</h3><p>Focused desktop utilities and systems that collect and organize data.</p><span class="card-go">Start with this <i>↗</i></span></a>
-          <a class="service-card tilt" href="#contact" data-type="Website"><div class="service-icon" aria-hidden="true">◎</div><h3>Business websites</h3><p>Fast, responsive websites that explain your offer clearly.</p><span class="card-go">Start with this <i>↗</i></span></a>
-        </div>
+    <section class="marquee" aria-label="What Pixolab builds">
+      <div class="marquee-track">
+        <span>Mobile apps</span><span>Web platforms</span><span>AI products</span><span>Cloud &amp; hosting</span><span>Desktop tools</span><span>Business websites</span>
+        <span aria-hidden="true">Mobile apps</span><span aria-hidden="true">Web platforms</span><span aria-hidden="true">AI products</span><span aria-hidden="true">Cloud &amp; hosting</span><span aria-hidden="true">Desktop tools</span><span aria-hidden="true">Business websites</span>
       </div>
     </section>
 
-    <section class="section process-section" id="process">
+    <!-- Work -->
+    <section class="section" id="work">
       <div class="container">
-        <div class="eyebrow">A CLEAR PATH FORWARD</div>
-        <h2>From first conversation<br><span>to a product in use.</span></h2>
-        <div class="process-grid">
-          <article class="step tilt"><span class="step-no">01</span><h3>Understand</h3><p>We learn what you want to achieve, who it serves and what success looks like.</p></article>
-          <article class="step tilt"><span class="step-no">02</span><h3>Shape</h3><p>We define the scope, key screens and practical build plan before development.</p></article>
-          <article class="step tilt"><span class="step-no">03</span><h3>Build</h3><p>We develop the product and bring its app, platform and backend together.</p></article>
-          <article class="step tilt"><span class="step-no">04</span><h3>Run</h3><p>We can continue with hosting, monitoring, maintenance and improvements.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section work-section" id="work">
-      <div class="container">
-        <div class="section-heading">
-          <div><div class="eyebrow">EXPERIENCE ACROSS PRODUCT TYPES</div><h2>Work that spans<br><span>different industries.</span></h2></div>
+        <div class="section-head rv">
+          <div><div class="eyebrow">Selected work</div><h2>Real products<br>across industries.</h2></div>
           <p>A selection of product categories Pixolab has worked on, as described in its studio portfolio.</p>
         </div>
-        <div class="work-list">
-          <article class="work-card tilt"><h3>Education &amp; communities</h3><p>Student apps, learning communities, support chat and speaking-practice tools.</p><div class="chips-row"><span>Apps</span><span>Community</span><span>Communication</span></div></article>
-          <article class="work-card tilt"><h3>Sales &amp; marketing</h3><p>Campaign workflows and call-tracking tools for sales teams.</p><div class="chips-row"><span>Automation</span><span>Campaigns</span><span>Analytics</span></div></article>
-          <article class="work-card tilt"><h3>AI &amp; creative tools</h3><p>AI applications and tools for transforming video and creating visual content.</p><div class="chips-row"><span>AI</span><span>Media</span><span>Productivity</span></div></article>
-          <article class="work-card tilt"><h3>Productivity &amp; data</h3><p>Planning tools, project management, desktop utilities and education data systems.</p><div class="chips-row"><span>Workflow</span><span>Desktop</span><span>Data</span></div></article>
+        <div class="folders">
+          <article class="folder rv" style="--a:#0f86c9;--b:#5ce1ff;--c:#0b1016"><div class="papers"><i></i><i></i><i></i></div><div class="front"><h3>Education &amp; communities</h3><p>Student apps, learning communities, support chat and speaking-practice tools.</p><div class="tags"><span>Apps</span><span>Community</span><span>Communication</span></div></div></article>
+          <article class="folder rv" style="--a:#0b1016;--b:#bfe9fb;--c:#0b5c8f"><div class="papers"><i></i><i></i><i></i></div><div class="front"><h3>Sales &amp; marketing</h3><p>Campaign workflows and call-tracking tools for sales teams.</p><div class="tags"><span>Automation</span><span>Campaigns</span><span>Analytics</span></div></div></article>
+          <article class="folder rv" style="--a:#5ce1ff;--b:#06406b;--c:#3dbdea"><div class="papers"><i></i><i></i><i></i></div><div class="front"><h3>AI &amp; creative tools</h3><p>AI applications and tools for transforming video and creating visual content.</p><div class="tags"><span>AI</span><span>Media</span><span>Productivity</span></div></div></article>
+          <article class="folder rv" style="--a:#06406b;--b:#0b1016;--c:#bfe9fb"><div class="papers"><i></i><i></i><i></i></div><div class="front"><h3>Productivity &amp; data</h3><p>Planning tools, project management, desktop utilities and education data systems.</p><div class="tags"><span>Workflow</span><span>Desktop</span><span>Data</span></div></div></article>
         </div>
       </div>
     </section>
 
-    <section class="section objections-section" id="faq">
-      <div class="container objection-wrap">
-        <div><div class="eyebrow">BEFORE YOU REACH OUT</div><h2>Good questions.<br><span>Clear answers.</span></h2></div>
-        <div class="objections">
-          <details class="faq" name="faq" open><summary><span>“I only have an idea. Is that enough?”</span><i aria-hidden="true"></i></summary><p>Yes. Start with the problem you want to solve. We can help shape the idea into a practical scope.</p></details>
-          <details class="faq" name="faq"><summary><span>“Do you only build, or can you support it too?”</span><i aria-hidden="true"></i></summary><p>Pixolab offers an end-to-end approach, including hosting, monitoring and ongoing maintenance.</p></details>
-          <details class="faq" name="faq"><summary><span>“What will my project cost?”</span><i aria-hidden="true"></i></summary><p>It depends on the scope and requirements. Share the basics first so the team can understand what you need.</p></details>
+    <!-- Services -->
+    <section class="section section-line" id="services">
+      <div class="container">
+        <div class="section-head rv">
+          <div><div class="eyebrow">What we build</div><h2>Everything your product<br>needs to work.</h2></div>
+          <p>From the interface people use to the systems behind it. Pick one to start your enquiry.</p>
+        </div>
+        <div class="svc-list">
+          <a class="svc rv" href="#start" data-type="Mobile application"><span class="svc-no">01</span><h3>Mobile applications</h3><div><p>Android and iOS experiences, from product design through release.</p><div class="tags"><span>Android</span><span>iOS</span><span>Product design</span></div></div><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+          <a class="svc rv" href="#start" data-type="Web platform / portal"><span class="svc-no">02</span><h3>Web platforms</h3><div><p>Customer-facing products, dashboards and staff portals.</p><div class="tags"><span>Products</span><span>Dashboards</span><span>Portals</span></div></div><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+          <a class="svc rv" href="#start" data-type="AI product"><span class="svc-no">03</span><h3>AI products</h3><div><p>Useful AI features and complete AI-powered applications.</p><div class="tags"><span>AI features</span><span>AI apps</span></div></div><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+          <a class="svc rv" href="#start" data-type="Cloud &amp; hosting"><span class="svc-no">04</span><h3>Cloud &amp; infrastructure</h3><div><p>Servers, databases, hosting and monitoring to keep products running.</p><div class="tags"><span>Hosting</span><span>Databases</span><span>Monitoring</span></div></div><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+          <a class="svc rv" href="#start" data-type="Desktop or data tool"><span class="svc-no">05</span><h3>Desktop &amp; data tools</h3><div><p>Focused desktop utilities and systems that collect and organize data.</p><div class="tags"><span>Desktop</span><span>Data systems</span></div></div><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+          <a class="svc rv" href="#start" data-type="Website"><span class="svc-no">06</span><h3>Business websites</h3><div><p>Fast, responsive websites that explain your offer clearly.</p><div class="tags"><span>Responsive</span><span>Fast</span></div></div><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
         </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> LET'S TALK ABOUT YOUR PRODUCT</div>
-          <h2>Tell us what<br>you're building.</h2>
-          <p>Share a few details. The Pixolab team can review your requirements and discuss a sensible next step.</p>
-          <div class="contact-direct"><span>Prefer a direct message?</span><a class="button button-ghost button-small" href="https://wa.me/923396331313" target="_blank" rel="noopener"><b>WhatsApp Pixolab</b><span class="arrow" aria-hidden="true">↗</span></a></div>
+    <!-- Process: path draws itself on scroll -->
+    <section class="process" id="process">
+      <div class="container">
+        <div class="process-head rv">
+          <div class="eyebrow light">Process</div>
+          <h2>From idea to launch,<br>step by step.</h2>
+          <p>One team from the first call to launch day. Clear steps, no surprises.</p>
+        </div>
+        <div class="snake" id="snake">
+          <svg viewBox="0 0 1200 1100" aria-hidden="true">
+            <defs><path id="snakePath" pathLength="1" d="M700 0C700 100 960 80 900 190S420 300 300 440S700 600 880 700S480 860 340 960S600 1040 600 1100"/></defs>
+            <use class="snake-track" href="#snakePath"/><use class="snake-draw" href="#snakePath"/>
+          </svg>
+          <ol class="nodes">
+            <li class="node" data-at=".14"><span class="dot">01</span><div><h3>Understand</h3><p>We learn what you want to achieve, who it serves and what success looks like.</p></div></li>
+            <li class="node" data-at=".39"><span class="dot">02</span><div><h3>Shape</h3><p>We define the scope, key screens and practical build plan before development.</p></div></li>
+            <li class="node" data-at=".64"><span class="dot">03</span><div><h3>Build</h3><p>We develop the product and bring its app, platform and backend together.</p></div></li>
+            <li class="node" data-at=".88"><span class="dot">04</span><div><h3>Run</h3><p>We can continue with hosting, monitoring, maintenance and improvements.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Words light up on scroll -->
+    <section class="statement">
+      <div class="container">
+        <p class="scroll-text" id="scrollText">After launch, we stay. The same team hosts, monitors and keeps improving your product.</p>
+      </div>
+    </section>
+
+    <!-- CTA + one-question-at-a-time form -->
+    <section class="cta-wrap" id="start">
+      <div class="cta rv">
+        <div class="cta-copy">
+          <div class="eyebrow light"><span class="eyebrow-dot"></span> About a minute</div>
+          <h2 aria-label="Have an idea? Let's build it.">Have an idea?<br>Let's <b class="typed" data-typed="design it.|build it.|run it.">design it.</b></h2>
+          <p>Four quick questions. The Pixolab team reviews your answers and suggests a sensible next step.</p>
+          <a class="text-link light" href="https://wa.me/923396331313" target="_blank" rel="noopener">Or message us on WhatsApp <span aria-hidden="true">→</span></a>
         </div>
 
-        <form class="lead-form" id="leadForm">
-          <div class="form-heading"><span>PROJECT ENQUIRY</span><b>About a minute</b></div>
-
-          <label for="name">Your name</label>
-          <input id="name" name="name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name" required>
-
-          <label for="email">Work email</label>
-          <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
-
-          <fieldset class="chip-group">
-            <legend>What do you want to build?</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="type" value="Mobile application" required><span>Mobile app</span></label>
-              <label class="chip"><input type="radio" name="type" value="Web platform / portal"><span>Web platform</span></label>
-              <label class="chip"><input type="radio" name="type" value="AI product"><span>AI product</span></label>
-              <label class="chip"><input type="radio" name="type" value="Website"><span>Website</span></label>
-              <label class="chip"><input type="radio" name="type" value="Cloud &amp; hosting"><span>Cloud &amp; hosting</span></label>
-              <label class="chip"><input type="radio" name="type" value="Desktop or data tool"><span>Desktop / data tool</span></label>
-              <label class="chip"><input type="radio" name="type" value="Not sure yet"><span>Not sure yet</span></label>
+        <form class="lead-form" id="leadForm" novalidate>
+          <div class="form-top"><span id="stepLabel">Step 1 of 4</span><span class="saved" id="saved" aria-hidden="true"><svg class="ico"><use href="#i-check"/></svg> Saved</span></div>
+          <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
+          <div class="chips" id="chips"></div>
+          <div class="steps">
+            <fieldset class="step">
+              <legend>What do you want to build?</legend>
+              <p class="step-hint">Pick the closest one — you can change it later.</p>
+              <div class="opts">
+                <label class="opt"><input type="radio" name="type" value="Mobile application" required><span>Mobile app</span></label>
+                <label class="opt"><input type="radio" name="type" value="Web platform / portal"><span>Web platform</span></label>
+                <label class="opt"><input type="radio" name="type" value="AI product"><span>AI product</span></label>
+                <label class="opt"><input type="radio" name="type" value="Website"><span>Website</span></label>
+                <label class="opt"><input type="radio" name="type" value="Cloud &amp; hosting"><span>Cloud &amp; hosting</span></label>
+                <label class="opt"><input type="radio" name="type" value="Desktop or data tool"><span>Desktop / data tool</span></label>
+                <label class="opt"><input type="radio" name="type" value="Not sure yet"><span>Not sure yet — help me decide</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="step" hidden>
+              <legend>When do you want to start?</legend>
+              <p class="step-hint">A rough idea is fine.</p>
+              <div class="opts">
+                <label class="opt"><input type="radio" name="timeline" value="Immediately" required><span>Immediately</span></label>
+                <label class="opt"><input type="radio" name="timeline" value="Within 1 month"><span>Within 1 month</span></label>
+                <label class="opt"><input type="radio" name="timeline" value="1–3 months"><span>1–3 months</span></label>
+                <label class="opt"><input type="radio" name="timeline" value="Just exploring"><span>Just exploring</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="step" hidden>
+              <legend>What budget are you working with?</legend>
+              <p class="step-hint">This helps us suggest a sensible scope.</p>
+              <div class="opts">
+                <label class="opt"><input type="radio" name="budget" value="Under $2,000" required><span>Under $2,000</span></label>
+                <label class="opt"><input type="radio" name="budget" value="$2,000–$5,000"><span>$2,000–$5,000</span></label>
+                <label class="opt"><input type="radio" name="budget" value="$5,000–$10,000"><span>$5,000–$10,000</span></label>
+                <label class="opt"><input type="radio" name="budget" value="$10,000+"><span>$10,000+</span></label>
+                <label class="opt"><input type="radio" name="budget" value="Need guidance"><span>Not sure — guide me</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="step" hidden>
+              <legend>Where should we send the next steps?</legend>
+              <p class="step-hint">Last one. We only use this to reply to your enquiry.</p>
+              <label class="field" for="name">Your name</label>
+              <input id="name" name="name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name" required>
+              <label class="field" for="email">Work email</label>
+              <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+            </fieldset>
+            <div class="step step-done" hidden>
+              <svg class="done-check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 15-17"/></svg>
+              <h3>Your message is ready.</h3>
+              <p>WhatsApp has opened with your project details filled in. Review it and press Send there.</p>
+              <a class="btn" id="waLink" href="https://wa.me/923396331313" target="_blank" rel="noopener"><span>Open WhatsApp again</span><i><svg class="ico"><use href="#i-arrow"/></svg></i></a>
+              <button class="link-btn" type="button" id="restart">Start a new enquiry</button>
             </div>
-          </fieldset>
-
-          <div class="form-row">
-            <div><label for="budget">Estimated budget</label><select id="budget" name="budget" required><option value="" disabled selected>Select range</option><option>Under $2,000</option><option>$2,000–$5,000</option><option>$5,000–$10,000</option><option>$10,000+</option><option>Need guidance</option></select></div>
-            <div><label for="timeline">When do you want to start?</label><select id="timeline" name="timeline" required><option value="" disabled selected>Select timing</option><option>Immediately</option><option>Within 1 month</option><option>1–3 months</option><option>Just exploring</option></select></div>
           </div>
-
-          <button class="button button-primary submit-button" type="submit"><b>Send project details</b><span class="arrow" aria-hidden="true">↗</span></button>
-          <p class="form-note">Your details will be used to respond to this project enquiry. No automated mailing list signup. Sending opens WhatsApp with your message ready to review.</p>
+          <div class="form-nav">
+            <button class="link-btn" type="button" id="back" hidden>← Back</button>
+            <button class="btn" type="submit" id="next"><span id="nextLabel">Continue</span><i><svg class="ico"><use href="#i-arrow"/></svg></i></button>
+          </div>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div class="rv"><div class="eyebrow">FAQ</div><h2>Questions<br>founders ask.</h2><p class="faq-note">Still have one? Message us on WhatsApp.</p></div>
+        <div class="faq-list rv">
+          <details name="faq" open><summary><span>01</span>I only have an idea. Is that enough?<i aria-hidden="true"></i></summary><p>Yes. Start with the problem you want to solve. We can help shape the idea into a practical scope.</p></details>
+          <details name="faq"><summary><span>02</span>Do you only build, or can you support it too?<i aria-hidden="true"></i></summary><p>Pixolab offers an end-to-end approach, including hosting, monitoring and ongoing maintenance.</p></details>
+          <details name="faq"><summary><span>03</span>What will my project cost?<i aria-hidden="true"></i></summary><p>It depends on the scope and requirements. Share the basics first so the team can understand what you need.</p></details>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M16 12 8 20l8 8M24 12l8 8-8 8"/></svg></span><span>PIXOLAB <b>SOLUTIONS</b></span></a><span>© <span id="year"></span> Pixolab Solutions</span><a href="mailto:pixolabsolutions@gmail.com">pixolabsolutions@gmail.com</a></div></footer>
-  <script src="script.js?v=4"></script>
+  <footer class="footer">
+    <div class="container footer-top">
+      <div><svg class="footer-mark"><use href="#i-mark"/></svg><p>Pixolab Solutions<br>We build it. We run it.</p></div>
+      <nav aria-label="Footer"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+      <div class="footer-contact"><a href="mailto:pixolabsolutions@gmail.com">pixolabsolutions@gmail.com</a><a href="https://wa.me/923396331313" target="_blank" rel="noopener">WhatsApp +92 339 6331313</a><a href="#top">Back to top ↑</a></div>
+    </div>
+    <div class="wordmark" aria-hidden="true">pixolab</div>
+    <div class="container footer-bottom">© <span id="year"></span> Pixolab Solutions</div>
+  </footer>
+
+  <a class="fab" href="https://wa.me/923396331313" target="_blank" rel="noopener" aria-label="Chat with Pixolab on WhatsApp"><svg class="ico"><use href="#i-chat"/></svg></a>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
