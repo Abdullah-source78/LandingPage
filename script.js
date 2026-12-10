@@ -164,4 +164,30 @@ $$("[data-type]").forEach(row => row.addEventListener("click", () => {
   show(1, false);
 }));
 
+/* ---------- Active nav link on scroll ---------- */
+const links = $$("#nav a");
+const sectionIds = links.map(a => a.getAttribute("href").slice(1));
+const sections = sectionIds.map(id => $(`#${id}`)).filter(Boolean);
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.getAttribute("id");
+      links.forEach(a => {
+        const active = a.getAttribute("href") === `#${id}`;
+        a.classList.toggle("on", active);
+      });
+    }
+  });
+}, { rootMargin: "-10% 0% -80% 0%", threshold: 0 });
+
+sections.forEach(sec => observer.observe(sec));
+
+// Keep Home active when at the very top of the page
+addEventListener("scroll", () => {
+  if (window.scrollY < 50) {
+    links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#top"));
+  }
+}, { passive: true });
+
 $("#year").textContent = new Date().getFullYear();
