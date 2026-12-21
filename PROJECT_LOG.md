@@ -15,6 +15,6 @@
 ## 2026-12-22 — Hosting moved from Cloudflare Pages to our own server
 - Owner's decision: the site no longer runs on Cloudflare Pages. `pixolabsolutions.com` and `www` are now served from our own server, from a copy of this repo.
 - Deploying is unchanged for whoever edits the site: push to `main`, and the server picks it up within 2 minutes. A force-push or rewritten history stops the updates until someone fixes the copy on the server.
-- Both custom domains were removed from the Cloudflare Pages project. The Pages project itself still exists until the owner confirms deleting it; until then every push also builds there, on its `pages.dev` address only.
+- Both custom domains were removed from the Cloudflare Pages project, and the project was then deleted on the owner's confirmation. The `pages.dev` address no longer exists; pushes build nowhere else.
 - Kept the same: http redirects to https, mail records for the domain, and `tools.pixolabsolutions.com` (a separate project).
 - Server details are in the maintainer's private server notes, not in this public repo.
